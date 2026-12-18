@@ -10,6 +10,7 @@
 | 프로젝트 | 내용 | 기술 |
 |---|---|---|
 | [실시간 리스크 관리 시스템](https://github.com/Runphg/High-Frequency-Trading-System) | 주식 시세가 들어올 때마다 10만 개 시나리오로 하루 99% VaR를 계산해 MySQL에 기록 | Kafka, C++, OpenMP, MySQL, Docker |
+| [주식 체결 서버](https://github.com/Runphg/stock-trading-server) | 여러 클라이언트의 동시 주문을 처리하는 서버를 select 기반과 스레드 풀 두 방식으로 구현 | C, 소켓, pthread |
 | [편의점 체인 데이터베이스](https://github.com/Runphg/convenience-store-db) | 테이블 8개 설계(BCNF, CHECK 제약)와 운영 질문 7가지를 조회하는 CLI | MySQL, SQL, C++ |
 | [중국어 키보드 글자 빈도 분석](https://github.com/Runphg/chinese-keyboard-corpus) | 뉴스와 SNS 글을 모아 키보드 배열 설계에 쓸 글자 빈도 분석 | Python, Selenium |
 
